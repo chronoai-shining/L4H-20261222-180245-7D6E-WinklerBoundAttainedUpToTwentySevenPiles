@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "giving a(n) = ⌈n(2n − 1)/3⌉ (2 ≤ n ≤ 23, n ≠ 6; n = 25, 27)",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, ((2 ≤ n ∧ n ≤ 23 ∧ n ≠ 6) ∨ n = 25 ∨ n = 27) →\n    pileReversalMoves n = winklerBound n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+  "reading": {
+    "en": {
+      "contribution": "Lean statement for the listed numbers of piles, equating the least number of moves with Winkler's bound.",
+      "credit": "The cases from two to eight piles except six are not proved in the selected edition. Its Section 5 takes the values for at most eight piles from OEIS A013927, its reference 5, an entry attributed to Graham Brightwell, Michael Littman and Peter Winkler, with the values for seven and eight piles by Bert Dobbelaere (2020). Of these, three and five piles also follow from Theorem 12 of the edition and from the earlier work of Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012). Martin Strehler proves the cases from nine to twenty-three piles and for twenty-five and twenty-seven in the selected edition, by the lower bound of Theorem 3 and the explicit solutions of Section 5; nine and seventeen piles also follow from Theorem 12 and from the work of Ito, Teruyama and Yoshida. Peter Winkler gave the lower bound.",
+      "motivation": "These values extend the known terms of OEIS A013927 from eight to twenty-three piles and to twenty-five and twenty-seven, and they are the evidence for the conjecture of Ito, Teruyama and Yoshida.",
+      "statement": "For every $n$ with $2\\le n\\le23$ and $n\\ne6$, and for $n=25$ and $n=27$, $a(n)=\\lceil n(2n-1)/3\\rceil$.",
+      "title": "Winkler's bound is attained for two to twenty-three piles of two cards except six, and for twenty-five and twenty-seven"
+    },
+    "zh": {
+      "contribution": "Lean 命题对所列堆数断言最少步数等于 Winkler 下界。",
+      "credit": "二至八堆（六堆除外）的情形并未在本版中证明。本版第 5 节说明不超过八堆的值取自其参考文献 5，即 OEIS A013927；该条目归于 Graham Brightwell、Michael Littman 与 Peter Winkler，其中七堆与八堆的值由 Bert Dobbelaere（2020 年）给出。其中三堆与五堆也可由本版定理 12 以及 Hiro Ito、Junichi Teruyama 与 Yuichi Yoshida（2012 年）此前的工作得到。Martin Strehler 在本版中借助定理 3 的下界与第 5 节的显式解，证明了从九到二十三堆以及二十五和二十七堆的情形；九堆与十七堆也可由定理 12 以及 Ito、Teruyama 与 Yoshida 的工作得到。下界由 Peter Winkler 给出。",
+      "motivation": "这些值将 OEIS A013927 的已知项从八堆扩展到二十三堆以及二十五和二十七堆，并构成 Ito、Teruyama 与 Yoshida 猜想的证据。",
+      "statement": "对每个满足 $2\\le n\\le23$ 且 $n\\ne6$ 的 $n$，以及 $n=25$ 与 $n=27$，有 $a(n)=\\lceil n(2n-1)/3\\rceil$。",
+      "title": "对二至二十三堆（六堆除外）以及二十五堆和二十七堆的每堆两张牌，Winkler 下界可达"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-180245-7D6E-WinklerBoundAttainedUpToTwentySevenPiles",
+  "review_scope": {
+    "boundary_cases": "Six piles are excluded because they need one more move than the bound. One pile is excluded as for the lower bound. Twenty-four and twenty-six piles are not claimed; they remain open.",
+    "correspondence": {
+      "conclusion": "The least number of moves that reverse the n piles equals winklerBound n.",
+      "correspondence": "The equality of pileReversalMoves n and winklerBound n for each listed n says that a run of the bound length exists and, by the lower bound, none is shorter. The disjunction lists the ranges of the displayed formula: two to twenty-three except six, twenty-five and twenty-seven.",
+      "definitions": "pileReversalMoves n and winklerBound n are as for the conjecture.",
+      "hypotheses": "n lies between two and twenty-three and differs from six, or n is twenty-five or twenty-seven.",
+      "reviewer": "site-review-DM9hSvCiywYfivz_DkkerXgnjpo1aK10LYYgB5CjpqY",
+      "scope": "Two to twenty-three piles except six, and twenty-five and twenty-seven piles.",
+      "source_statement": "Page 1, Section 1, list of results, item 3: giving a(n) = ⌈n(2n − 1)/3⌉ (2 ≤ n ≤ 23, n ≠ 6; n = 25, 27)"
+    },
+    "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+    "domains": "n is a natural number in the listed finite set, and pileReversalMoves n is the infimum of a set of natural numbers.",
+    "nonvacuity": "The hypothesis holds for twenty-three numbers of piles: two to twenty-three except six, twenty-five and twenty-seven.",
+    "preparer": "site-publication-6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+    "reviewer": "site-review-DM9hSvCiywYfivz_DkkerXgnjpo1aK10LYYgB5CjpqY",
+    "source_sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
+    "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Martin Strehler"
+    ],
+    "locator": "Page 1, Section 1, list of results, item 3",
+    "path": "README.md",
+    "prior_credit": "The cases from two to eight piles except six are not proved in the selected edition. Its Section 5 takes the values for at most eight piles from OEIS A013927, its reference 5, an entry attributed to Graham Brightwell, Michael Littman and Peter Winkler, with the values for seven and eight piles by Bert Dobbelaere (2020). Of these, three and five piles also follow from Theorem 12 of the edition and from the earlier work of Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012). Martin Strehler proves the cases from nine to twenty-three piles and for twenty-five and twenty-seven in the selected edition, by the lower bound of Theorem 3 and the explicit solutions of Section 5; nine and seventeen piles also follow from Theorem 12 and from the work of Ito, Teruyama and Yoshida. Peter Winkler gave the lower bound.",
+    "revision": "6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+    "sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027"
+  },
+  "source_digest": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
+  "sources": {
+    "README.md": {
+      "sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- A position of the card puzzle with `n` piles: pile `i` holds a multiset of cards, and each\ncard is named by the pile where it starts. -/\nabbrev PilePosition (n : ℕ) := Fin n → Multiset (Fin n)\n\n/-- The starting position: pile `i` holds two copies of card `i`. -/\ndef pileStart (n : ℕ) : PilePosition n := fun i => {i, i}\n\n/-- The target position with the order of the piles reversed: pile `i` holds two copies of\ncard `Fin.rev i`, the card that starts in the mirror pile. -/\ndef pileGoal (n : ℕ) : PilePosition n := fun i => {Fin.rev i, Fin.rev i}\n\n/-- One move transposes a card `x` of pile `i` with a different card `y` of the adjacent\npile `j`, the pile just right of `i`. -/\ndef pileMove (n : ℕ) (p q : PilePosition n) : Prop :=\n  ∃ i j : Fin n, j.val = i.val + 1 ∧ ∃ x ∈ p i, ∃ y ∈ p j, x ≠ y ∧\n    q = Function.update (Function.update p i (y ::ₘ (p i).erase x)) j (x ::ₘ (p j).erase y)\n\n/-- `pileRun n k p`: the positions `p 0, p 1, ..., p k` start at the starting position, finish\nat the reversed position, and consecutive positions differ by one move. -/\ndef pileRun (n k : ℕ) (p : ℕ → PilePosition n) : Prop :=\n  p 0 = pileStart n ∧ p k = pileGoal n ∧ ∀ t < k, pileMove n (p t) (p (t + 1))\n\n/-- `pileSolvable n k`: some sequence of exactly `k` moves reverses the order of the piles. -/\ndef pileSolvable (n k : ℕ) : Prop :=\n  ∃ p : ℕ → PilePosition n, pileRun n k p\n\n/-- The least number of moves that reverse the order of the `n` piles (OEIS A013927). -/\nnoncomputable def pileReversalMoves (n : ℕ) : ℕ :=\n  sInf {k : ℕ | pileSolvable n k}\n\n/-- Winkler's bound, the least integer at least `n * (2 * n - 1) / 3`. -/\ndef winklerBound (n : ℕ) : ℕ :=\n  (n * (2 * n - 1) + 2) / 3\n\n/-- Winkler's bound is attained for two to twenty-three piles except six, and for twenty-five\nand twenty-seven piles. -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, ((2 ≤ n ∧ n ≤ 23 ∧ n ≠ 6) ∨ n = 25 ∨ n = 27) →\n    pileReversalMoves n = winklerBound n\n",
+    "state": "preparing",
+    "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f"
+  },
+  "target_id": "proposition"
+}
