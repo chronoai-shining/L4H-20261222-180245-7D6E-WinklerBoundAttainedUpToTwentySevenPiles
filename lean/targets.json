@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-180245-7D6E-WinklerBoundAttainedUpToTwentySevenPiles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f",
+      "source": {
+        "revision": "6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+        "path": "README.md",
+        "sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
+        "authors": [
+          "Martin Strehler"
+        ],
+        "locator": "Page 1, Section 1, list of results, item 3",
+        "prior_credit": "The cases from two to eight piles except six are not proved in the selected edition. Its Section 5 takes the values for at most eight piles from OEIS A013927, its reference 5, an entry attributed to Graham Brightwell, Michael Littman and Peter Winkler, with the values for seven and eight piles by Bert Dobbelaere (2020). Of these, three and five piles also follow from Theorem 12 of the edition and from the earlier work of Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012). Martin Strehler proves the cases from nine to twenty-three piles and for twenty-five and twenty-seven in the selected edition, by the lower bound of Theorem 3 and the explicit solutions of Section 5; nine and seventeen piles also follow from Theorem 12 and from the work of Ito, Teruyama and Yoshida. Peter Winkler gave the lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n$ with $2\\le n\\le23$ and $n\\ne6$, and for $n=25$ and $n=27$, $a(n)=\\lceil n(2n-1)/3\\rceil$.",
+          "title": "Winkler's bound is attained for two to twenty-three piles of two cards except six, and for twenty-five and twenty-seven",
+          "value": "These values extend the known terms of OEIS A013927 from eight to twenty-three piles and to twenty-five and twenty-seven, and they are the evidence for the conjecture of Ito, Teruyama and Yoshida."
+        },
+        "zh": {
+          "statement": "对每个满足 $2\\le n\\le23$ 且 $n\\ne6$ 的 $n$，以及 $n=25$ 与 $n=27$，有 $a(n)=\\lceil n(2n-1)/3\\rceil$。",
+          "title": "对二至二十三堆（六堆除外）以及二十五堆和二十七堆的每堆两张牌，Winkler 下界可达",
+          "value": "这些值将 OEIS A013927 的已知项从八堆扩展到二十三堆以及二十五和二十七堆，并构成 Ito、Teruyama 与 Yoshida 猜想的证据。"
+        }
+      }
+    }
+  }
 }
