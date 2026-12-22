@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The list excludes one, six, 24 and 26. The local wave replay checks all seventeen published lists and a breadth-first search checks 2 through 6.",
+      "clause": "source-claim",
+      "conclusion": "The paper’s Section 5 table and wave lists give the lower-bound values for 2 through 23 except six, and for 25 and 27. The target exactly uses that finite disjunction.",
+      "definitions": "The paper’s Section 5 table and wave lists give the lower-bound values for 2 through 23 except six, and for 25 and 27. The target exactly uses that finite disjunction.",
+      "dependencies": "The frozen target elaborated independently with the pinned Lean environment and no task-specific axioms.",
+      "hypotheses": "The paper’s Section 5 table and wave lists give the lower-bound values for 2 through 23 except six, and for 25 and 27. The target exactly uses that finite disjunction.",
+      "nonvacuity": "The list excludes one, six, 24 and 26. The local wave replay checks all seventeen published lists and a breadth-first search checks 2 through 6.",
+      "quantifiers": "The paper’s Section 5 table and wave lists give the lower-bound values for 2 through 23 except six, and for 25 and 27. The target exactly uses that finite disjunction.",
+      "scope_and_credit": "Strehler Section 5, pages 7 to 9, and the author’s wave description.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b974d014915287925c841f224ec35263d37f41e0d6ca53e1d966477e1d86adf0",
+  "repository": "lean4human/L4H-20261222-180245-7D6E-WinklerBoundAttainedUpToTwentySevenPiles",
+  "reviewer_operation": "site-review-DM9hSvCiywYfivz_DkkerXgnjpo1aK10LYYgB5CjpqY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The paper’s Section 5 table and wave lists give the lower-bound values for 2 through 23 except six, and for 25 and 27. The target exactly uses that finite disjunction. The list excludes one, six, 24 and 26. The local wave replay checks all seventeen published lists and a breadth-first search checks 2 through 6.",
+  "source_digest": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
+  "target_id": "proposition"
+}

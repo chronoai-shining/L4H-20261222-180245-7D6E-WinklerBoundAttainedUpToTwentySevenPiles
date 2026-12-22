@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f",
-      "source": {
-        "revision": "6b14ed66d3c9ac195420a4f87d550a8d3972f917",
-        "path": "README.md",
-        "sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
-        "authors": [
-          "Martin Strehler"
-        ],
-        "locator": "Page 1, Section 1, list of results, item 3",
-        "prior_credit": "The cases from two to eight piles except six are not proved in the selected edition. Its Section 5 takes the values for at most eight piles from OEIS A013927, its reference 5, an entry attributed to Graham Brightwell, Michael Littman and Peter Winkler, with the values for seven and eight piles by Bert Dobbelaere (2020). Of these, three and five piles also follow from Theorem 12 of the edition and from the earlier work of Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012). Martin Strehler proves the cases from nine to twenty-three piles and for twenty-five and twenty-seven in the selected edition, by the lower bound of Theorem 3 and the explicit solutions of Section 5; nine and seventeen piles also follow from Theorem 12 and from the work of Ito, Teruyama and Yoshida. Peter Winkler gave the lower bound."
-      },
       "reading": {
         "en": {
           "statement": "For every $n$ with $2\\le n\\le23$ and $n\\ne6$, and for $n=25$ and $n=27$, $a(n)=\\lceil n(2n-1)/3\\rceil$.",
@@ -35,7 +23,43 @@
           "title": "对二至二十三堆（六堆除外）以及二十五堆和二十七堆的每堆两张牌，Winkler 下界可达",
           "value": "这些值将 OEIS A013927 的已知项从八堆扩展到二十三堆以及二十五和二十七堆，并构成 Ito、Teruyama 与 Yoshida 猜想的证据。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Six piles are excluded because they need one more move than the bound. One pile is excluded as for the lower bound. Twenty-four and twenty-six piles are not claimed; they remain open.",
+        "correspondence": {
+          "conclusion": "The least number of moves that reverse the n piles equals winklerBound n.",
+          "correspondence": "The equality of pileReversalMoves n and winklerBound n for each listed n says that a run of the bound length exists and, by the lower bound, none is shorter. The disjunction lists the ranges of the displayed formula: two to twenty-three except six, twenty-five and twenty-seven.",
+          "definitions": "pileReversalMoves n and winklerBound n are as for the conjecture.",
+          "hypotheses": "n lies between two and twenty-three and differs from six, or n is twenty-five or twenty-seven.",
+          "reviewer": "site-review-DM9hSvCiywYfivz_DkkerXgnjpo1aK10LYYgB5CjpqY",
+          "scope": "Two to twenty-three piles except six, and twenty-five and twenty-seven piles.",
+          "source_statement": "Page 1, Section 1, list of results, item 3: giving a(n) = ⌈n(2n − 1)/3⌉ (2 ≤ n ≤ 23, n ≠ 6; n = 25, 27)"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+        "domains": "n is a natural number in the listed finite set, and pileReversalMoves n is the infimum of a set of natural numbers.",
+        "evidence": {
+          "audit_sha256": "2c82d208fd507896ed0240b36edcd81ec4669733bc21af763723e27dc3f6a950",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b974d014915287925c841f224ec35263d37f41e0d6ca53e1d966477e1d86adf0"
+        },
+        "nonvacuity": "The hypothesis holds for twenty-three numbers of piles: two to twenty-three except six, twenty-five and twenty-seven.",
+        "preparer": "site-publication-6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+        "reviewer": "site-review-DM9hSvCiywYfivz_DkkerXgnjpo1aK10LYYgB5CjpqY",
+        "source_sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027",
+        "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f"
+      },
+      "source": {
+        "authors": [
+          "Martin Strehler"
+        ],
+        "locator": "Page 1, Section 1, list of results, item 3",
+        "path": "README.md",
+        "prior_credit": "The cases from two to eight piles except six are not proved in the selected edition. Its Section 5 takes the values for at most eight piles from OEIS A013927, its reference 5, an entry attributed to Graham Brightwell, Michael Littman and Peter Winkler, with the values for seven and eight piles by Bert Dobbelaere (2020). Of these, three and five piles also follow from Theorem 12 of the edition and from the earlier work of Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012). Martin Strehler proves the cases from nine to twenty-three piles and for twenty-five and twenty-seven in the selected edition, by the lower bound of Theorem 3 and the explicit solutions of Section 5; nine and seventeen piles also follow from Theorem 12 and from the work of Ito, Teruyama and Yoshida. Peter Winkler gave the lower bound.",
+        "revision": "6b14ed66d3c9ac195420a4f87d550a8d3972f917",
+        "sha256": "08654580fe352fc44bcdedb4d7fc6fbb64e663ae2421902b9191e830553d9027"
+      },
+      "state": "ready",
+      "target_digest": "51bb0ed7de12f876a8b31ce9214ca40d2ec1dcb8ec40939de0dedea1df8c017f"
     }
   }
 }
